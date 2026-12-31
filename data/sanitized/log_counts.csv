@@ -1,0 +1,7 @@
+log,event_count,integrity_pre,integrity_post
+Security,21771,PASS,PASS
+System,2887,PASS,PASS
+Application,1127,PASS,PASS
+Defender,632,PASS,PASS
+Firewall,836,PASS,PASS
+PowerShell,495,PASS,PASS

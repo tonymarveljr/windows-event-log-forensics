@@ -1,0 +1,7 @@
+event_id,description,count
+4624,Successful logon,1270
+4625,Failed logon,12
+4634,Logoff,11
+4647,User-initiated logoff,7
+4648,Explicit credential usage,66
+4672,Special privileges assigned,1205

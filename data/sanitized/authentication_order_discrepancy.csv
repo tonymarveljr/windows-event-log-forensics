@@ -1,0 +1,4 @@
+sequence_by_record_id,security_record_id,event_id,relative_time_seconds_from_first_record
+1,19171,4625,0
+2,19404,4616,-5627.409
+3,19659,4625,-3204.921

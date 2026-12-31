@@ -1,0 +1,3 @@
+logon_type,status,substatus,count
+2,0xc000006d,0xc000006a,11
+5,0xc00000dc,0x0,1

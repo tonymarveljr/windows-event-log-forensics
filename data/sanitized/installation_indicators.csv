@@ -1,0 +1,6 @@
+provider,event_id,record_id,indicators
+MsiInstaller,11707,925,CodeMeter
+MsiInstaller,1033,926,CodeMeter
+MsiInstaller,11707,937,Bonjour
+MsiInstaller,11707,941,FTK; Exterro
+MsiInstaller,1033,942,FTK; Exterro

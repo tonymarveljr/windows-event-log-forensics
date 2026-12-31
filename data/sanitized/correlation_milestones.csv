@@ -1,0 +1,16 @@
+seconds_from_window_start,log,event_id,record_id,observation
+201.813,System,7040,2437,Service startup configuration change
+457.483,System,7045,2447,CodeMeter Runtime Server installation
+457.488,System,7045,2448,CmWebAdmin installation
+473.658,Application,11707,925,CodeMeter successful installation
+539.434,PowerShell,4104,445,First selected script block record
+541.475,PowerShell,4104,487,Last selected record in first burst
+544.140,Defender,5007,579,First exclusion configuration event
+544.143,Defender,5007,588,Last exclusion configuration event
+556.579,System,7045,2454,Bonjour Service installation
+557.793,Application,11707,937,Bonjour successful installation
+591.162,Application,11707,941,FTK successful installation
+644.464,System,7045,2456,AccessData driver installation
+971.660,PowerShell,4104,491,First selected record in second burst
+973.224,PowerShell,4104,524,Last selected record in second burst
+1034.228,Security,4625,23645,Service logon failure

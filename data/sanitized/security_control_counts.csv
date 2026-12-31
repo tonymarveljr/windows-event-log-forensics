@@ -1,0 +1,15 @@
+log,event_id,count
+Security,1102,0
+Security,4719,0
+Security,4907,17084
+System,104,0
+System,7040,162
+System,7045,25
+Defender,1116,0
+Defender,1117,0
+Defender,1118,0
+Defender,1119,0
+Defender,5001,0
+Defender,5007,513
+Defender,5013,0
+PowerShell,4104,426

@@ -1,0 +1,25 @@
+name: Validate repository
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dataset-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate sanitized case data
+        run: python3 -m unittest discover -s tests -p "test_*.py" -v
+
+  windows-powershell:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Parse and test PowerShell
+        shell: powershell
+        run: .\tests\Run-Tests.ps1
