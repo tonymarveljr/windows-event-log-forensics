@@ -47,7 +47,7 @@ On Windows, open PowerShell 5.1 or later in the repository directory and run the
 .\tests\Run-Tests.ps1
 ```
 
-The CI workflow is included for future execution on GitHub Actions. It runs the Python tests and Windows PowerShell tests separately. Local validation completed on December 31, 2026: 16 Python dataset tests, 35 Windows PowerShell checks, and 16 end-to-end integration checks passed. See [Validation results](docs/validation.md). GitHub Actions execution remains pending.
+The CI workflow is included for future execution on GitHub Actions. It runs the Python tests and Windows PowerShell tests separately. Local validation completed on December 31, 2026: 16 Python dataset tests, 35 Windows PowerShell checks, and 16 end-to-end integration checks passed. See [Validation results](docs/validation.md). The initial [GitHub Actions workflow](https://github.com/tonymarveljr/windows-event-log-forensics/actions/runs/53024113007) passed both validation jobs.
 
 ## Analyze your own evidence
 

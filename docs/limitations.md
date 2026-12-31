@@ -10,5 +10,5 @@
 - The PowerShell examination reconstructed selected logged fragments and performed static AST inspection; dynamic commands, alternate tools and unlogged activity were outside the selected check. A command reference, if found, would not prove execution or success.
 - Firewall counts were cataloged; packet traffic, rule bodies, and connection outcomes were not reconstructed.
 - The public data comprises curated, manually transcribed observations derived from the analyst's terminal outputs. It is not the set of 16 private hashed analysis artifacts and does not substitute for the raw logs.
-- Local validation completed successfully: 16 Python dataset tests, 35 Windows PowerShell checks, and 16 end-to-end integration checks. GitHub Actions remains unverified until the workflow executes.
+- Local validation completed successfully: 16 Python dataset tests, 35 Windows PowerShell checks, and 16 end-to-end integration checks. The initial GitHub Actions workflow passed for commit 78c8c2e. CI uses synthetic fixtures and sanitized datasets, not private acquired EVTX files.
 - No screenshots are supplied. Add only genuine, sanitized screenshots from the actual investigation after review if desired.

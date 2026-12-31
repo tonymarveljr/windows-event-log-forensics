@@ -36,4 +36,4 @@ authorized forensic working copies.
 Private validation reports are retained separately from this
 public repository.
 
-GitHub Actions execution is pending publication.
+GitHub Actions run #1 passed both the Windows PowerShell and Python dataset validation jobs for commit 78c8c2e.
